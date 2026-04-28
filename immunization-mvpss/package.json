@@ -1,0 +1,24 @@
+{
+  "name": "immunization-mvp",
+  "version": "1.0.0",
+  "description": "Full-stack immunization reminder system with Express, PostgreSQL, JWT auth, and scheduled SMS alerts.",
+  "main": "backend/app.js",
+  "scripts": {
+    "start": "node backend/app.js",
+    "cron": "node backend/cron.js",
+    "test": "echo \"No automated tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "node-cron": "^4.2.1",
+    "pg": "^8.20.0"
+  }
+}

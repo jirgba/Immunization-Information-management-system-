@@ -1,0 +1,45 @@
+:root
+{
+    --primary: #007bff;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --info: #17a2b8;
+    --light: #f8f9fa;
+    --dark: #343a40;
+}
+
+li
+{
+    list-style: none;
+}
+
+a
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav-list
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-header
+{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.button
+{
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.5em 1em;
+    border-radius: 0.25em;
+    cursor: pointer;
+}
